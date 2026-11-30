@@ -1,7 +1,7 @@
 %global forgeurl https://github.com/vicinaehq/vicinae
 
 Name: vicinae
-Version: 0.30.1
+Version: 0.31.0
 Release: %autorelease
 Summary: A focused launcher for your desktop — native, fast, extensible 
 
